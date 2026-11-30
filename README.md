@@ -2,6 +2,15 @@
 
 Sadece Python 3 standart kütüphanesi kullanıldı (Linux / Ubuntu 26.04 + ROS 2 Lyrical).
 
+## Hızlı başlatma (video için)
+```bash
+chmod +x calistir/*.sh
+./calistir/0_video_basi.sh
+./calistir/gorev2.sh
+./calistir/gorev3.sh      # ~2 dk sürer, ps ve kill otomatik
+./calistir/gorev4.sh      # ROS 2 Lyrical gerekir
+```
+
 ## Video başı
 ```bash
 date; hostname; whoami; lsb_release -ds
